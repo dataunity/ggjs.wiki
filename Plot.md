@@ -1,3 +1,18 @@
+A Plot represents a single visualisation.
+
+Creating a Plot
+---------------
+The easiest way to create a plot is to define a plot spec in JSON and pass it to the plot creator function:
+<pre>
+var spec = {
+   "coord": "cartesian",
+   ...
+};
+var plot = ggd3.plot(spec);
+</pre>
+
+The plot can then be drawn to the page using a Renderer.
+
 Properties
 ----------
 * selector - [String] the CSS style selector to contain the plot [Should selector be in render() rather than Plot def???]
