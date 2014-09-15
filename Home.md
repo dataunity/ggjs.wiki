@@ -8,5 +8,5 @@ Documentation
 * DataSet - Data for a visualisation
 * [Layers](https://github.com/dataunity/ggd3/wiki/Layers) - Defines how data is drawn on the plot
 * Scales - Transforms data from data space into plot space
-* Axes - Guides to show data ranges
+* Axes - Position guides on the plot so data values can be read
 
