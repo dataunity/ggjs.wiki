@@ -13,6 +13,11 @@ var plot = ggd3.plot(spec);
 
 The plot can then be drawn to the page using a Renderer.
 
+<pre>
+var renderer = ggd3.renderer(plot);
+renderer.render(); # Plot is drawn on the screen
+</pre>
+
 Properties
 ----------
 * selector - [String] the CSS style selector to contain the plot [Should selector be in render() rather than Plot def???]
