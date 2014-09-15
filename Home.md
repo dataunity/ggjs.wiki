@@ -6,7 +6,7 @@ Documentation
 * [Plot](https://github.com/dataunity/ggd3/wiki/Plot) - A visualisation
 * Renderer - Draws a plot
 * DataSet - Data for a visualisation
-* Layer - Defines how data is drawn on the plot
+* [Layers](https://github.com/dataunity/ggd3/wiki/Layers) - Defines how data is drawn on the plot
 * Scales - Transforms data from data space into plot space
 * Axes - Guides to show data ranges
 
