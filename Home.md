@@ -1,14 +1,9 @@
-GGD3
-====
-
-Overview
---------
 An attempt to implement Layered Graphics in JavaScript.
 
 Documentation
 -------------
 
-* Plot - A visualisation
+* [Plot](https://github.com/dataunity/ggd3/wiki/Plot) - A visualisation
 * Renderer - Draws a plot
 * DataSet - Data for a visualisation
 * Layer - Defines how data is drawn on the plot
