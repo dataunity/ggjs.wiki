@@ -33,7 +33,7 @@ var spec = {
         }
     ],
     "scales": [
-        {"name": "x", "type": "ordinal"},  // How to convert data to screen
+        {"name": "x", "type": "ordinal"},  // How to map data to visuals
         {"name": "y", "type": "linear"},
         {"name": "color", "type": "category10"},
     ],
@@ -46,7 +46,8 @@ var spec = {
             "data": "data",
             "geom": "bar",  // Use bars geometry to make a bar chart
             "aesmappings": [
-                {aes: "x", field: "Product"},  // Map the data fields to visual elements
+                {aes: "x", field: "Product"},  // Map the data fields
+                                               // to visual elements
                 {aes: "y", field: "Stock"},
                 {aes: "fill", field: "Product", scale: "color"}
             ]
