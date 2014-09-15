@@ -60,3 +60,10 @@ var plot = ggd3.plot(spec);
 var renderer = ggd3.renderer(plot);
 renderer.render();
 </pre>
+
+Testing
+-------
+Testing is done with the Karma framework. Tests can be run with:
+<pre>
+karma start tests/config/karma.config.js 
+</pre>
