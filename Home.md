@@ -63,7 +63,7 @@ renderer.render();
 
 Testing
 -------
-Testing is done with the Karma framework. Tests can be run with:
+Testing is done with the Karma framework. Tests can be run with the following command from the project root directory:
 <pre>
 karma start tests/config/karma.config.js 
 </pre>
