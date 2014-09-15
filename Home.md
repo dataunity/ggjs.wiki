@@ -35,7 +35,7 @@ var spec = {
     "scales": [
         {"name": "x", "type": "ordinal"},  // How to map data to visuals
         {"name": "y", "type": "linear"},
-        {"name": "color", "type": "category10"},
+        {"name": "color", "type": "category10"}, // Use D3 colours
     ],
     "axes": [
         {"type": "x", "scale": "x"},
@@ -43,8 +43,8 @@ var spec = {
     ],
     "layers": [
         {
-            "data": "data",
-            "geom": "bar",  // Use bars geometry to make a bar chart
+            "data": "data", // Use the dataset called "data"
+            "geom": "bar",  // Use bar geometry (to make a bar chart)
             "aesmappings": [
                 {aes: "x", field: "Product"},  // Map the data fields
                                                // to visual elements
