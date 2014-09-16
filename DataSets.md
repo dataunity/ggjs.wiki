@@ -20,7 +20,7 @@ var dataset = {
 
 Data Format
 -----------
-Internally GGD3 works with data in a particular format - arrays of Javascript objects (in other words the format that's usually used for D3). Data will be automatically loaded in this format if the url is specified (with a supported content type):
+Internally GGJS works with data in a particular format - arrays of Javascript objects (in other words the format that's usually used for D3). Data will be automatically loaded in this format if the url is specified (with a supported content type):
 <pre>
 var data = [
   {"name": "Bob", "age": 40},
