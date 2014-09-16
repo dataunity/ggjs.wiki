@@ -2,7 +2,7 @@ An attempt to implement Layered Graphics in JavaScript. This uses the Grammar of
 
 Examples of GGJS visualisations can be seen [here](http://dataunity.github.io/ggjs/examples/index.html).
 
-The project is inspired by Hadley Wickham's work.
+The project is inspired by Hadley Wickham's work on Layered Graphics, particularly GGPlot2.
 
 Documentation
 -------------
