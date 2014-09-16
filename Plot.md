@@ -8,13 +8,13 @@ var spec = {
    "coord": "cartesian",
    ...
 };
-var plot = ggd3.plot(spec);
+var plot = ggjs.plot(spec);
 </pre>
 
 The plot can then be drawn to the page using a Renderer.
 
 <pre>
-var renderer = ggd3.renderer(plot);
+var renderer = ggjs.renderer(plot);
 renderer.render(); # Plot is drawn on the screen
 </pre>
 
