@@ -1,16 +1,16 @@
 An attempt to implement Layered Graphics in JavaScript. This uses the Grammar of Graphics to map data to visual elements. D3 is used as the graphics rendering library.
 
-Examples of GGD3 visualisations can be seen [here](http://dataunity.github.io/ggd3/examples/index.html).
+Examples of GGJS visualisations can be seen [here](http://dataunity.github.io/ggjs/examples/index.html).
 
 The project is inspired by Hadley Wickham's work.
 
 Documentation
 -------------
 
-* [Plot](https://github.com/dataunity/ggd3/wiki/Plot) - A visualisation
+* [Plot](https://github.com/dataunity/ggjs/wiki/Plot) - A visualisation
 * Renderer - Draws a plot
-* [DataSet](https://github.com/dataunity/ggd3/wiki/DataSets) - Data for a visualisation
-* [Layers](https://github.com/dataunity/ggd3/wiki/Layers) - Defines how data is drawn on the plot
+* [DataSet](https://github.com/dataunity/ggjs/wiki/DataSets) - Data for a visualisation
+* [Layers](https://github.com/dataunity/ggjs/wiki/Layers) - Defines how data is drawn on the plot
 * Scales - Transforms data from data space into plot space
 * Axes - Position guides on the plot so data values can be read
 
@@ -56,8 +56,8 @@ var spec = {
 };
 
 // Turn the JSON spec into a plot definition and draw it
-var plot = ggd3.plot(spec);
-var renderer = ggd3.renderer(plot);
+var plot = ggjs.plot(spec);
+var renderer = ggjs.renderer(plot);
 renderer.render();
 </pre>
 
