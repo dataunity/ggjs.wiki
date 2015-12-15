@@ -63,7 +63,7 @@ renderer.render();
 
 Testing
 -------
-Testing is done with Jasmine. Tests can be run with the following command from the project root directory (assuming the NPM modules have been installed and you have grunt-cli installed):
+The tests are written using Jasmine. Tests can be run with the following command from the project root directory (assuming the NPM modules have been installed and you have grunt-cli installed):
 <pre>
 grunt
 </pre>
